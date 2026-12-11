@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>SauAI Gift</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>.gift{text-align:center;padding-top:40px}.gift .big{font-size:56px;margin:0}.btn{display:inline-block;margin-top:18px;padding:14px 28px;border-radius:999px;background:#7c3aed;color:#fff;font-weight:700;text-decoration:none}</style>
+</head>
+<body><div class="wrap gift">
+<a class="brand" href="/">SauAI</a>
+<p class="big" id="icon">⏳</p>
+<h1 id="title">Aapka gift check ho raha hai…</h1>
+<p id="msg"></p>
+<a class="btn" id="open" href="https://play.google.com/store/apps/details?id=in.sauai.app" style="display:none">SauAI kholein</a>
+</div>
+<script>
+(async () => {
+  const $ = id => document.getElementById(id);
+  const show = (icon, title, msg) => { $('icon').textContent = icon; $('title').textContent = title; $('msg').textContent = msg; $('open').style.display = 'inline-block'; };
+  const t = new URLSearchParams(location.search).get('t') || '';
+  try {
+    const r = await fetch('https://wseuiifcdkvmqmytsuyt.supabase.co/functions/v1/gift?json=1&t=' + encodeURIComponent(t));
+    const { status, credits } = await r.json();
+    if (status === 'ok') show('🎁', credits + ' credits aapke account me jud gaye!', 'SauAI kholein aur naye tools try karein. App hata diya ho to dobara install karke usi Google account se login karein, credits wahin milenge.');
+    else if (status === 'used') show('✅', 'Ye gift pehle hi mil chuka hai', 'Credits aapke SauAI account me hain. Usi Google account se login karke dekhein.');
+    else if (status === 'expired') show('⌛', 'Ye link expire ho gaya hai', 'SauAI me roz ke challenges aur referral se credits milte rehte hain.');
+    else show('🤔', 'Ye link sahi nahi lag raha', 'Email wala poora link dobara kholein.');
+  } catch (e) {
+    show('📶', 'Internet check karein', 'Thodi der baad email wala link dobara kholein.');
+  }
+})();
+</script>
+</body>
+</html>
