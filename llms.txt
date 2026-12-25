@@ -13,6 +13,18 @@
 - [Shaadi biodata format](https://sauai.in/shaadi-biodata-format.html): what to write in a marriage biodata, with a complete example.
 - [Leave application format](https://sauai.in/leave-application-format.html): office, school and college formats in English and Hindi.
 
+## Exam form photo and signature sizes (from official notices, checked 25 December 2026; Railway through web search extracts)
+- [All exams in one table](https://sauai.in/exam-photo-signature-size.html)
+- [SSC](https://sauai.in/ssc-photo-signature-size.html): photo Live photo in the form, no file; signature 10–20 KB, about 6.0 × 2.0 cm.
+- [UPSC](https://sauai.in/upsc-photo-signature-size.html): photo 20–200 KB, white background, face 75%; signature 20–100 KB, three signatures in one image.
+- [Railway RRB](https://sauai.in/railway-rrb-photo-signature-size.html): photo Live photo in the form; signature 30–49 KB, at least 140 × 60 px.
+- [IBPS](https://sauai.in/ibps-photo-signature-size.html): photo 20–50 KB, 200 × 230 px, plus a live photo; signature 10–20 KB, 140 × 60 px.
+- [SBI](https://sauai.in/sbi-photo-signature-size.html): photo 20–50 KB, 200 × 230 px, plus a live photo; signature 10–20 KB, 140 × 60 px.
+- [NEET UG](https://sauai.in/neet-photo-signature-size.html): photo 10–200 KB, white background, plus a live photo; signature 10–100 KB.
+- [JEE Main](https://sauai.in/jee-main-photo-signature-size.html): photo 10–200 KB, white background, plus a live photo; signature 10–100 KB.
+- [CUET UG](https://sauai.in/cuet-photo-signature-size.html): photo 10–200 KB, white background, plus a live photo; signature 10–50 KB.
+- [CTET](https://sauai.in/ctet-photo-signature-size.html): photo 10–100 KB, 3.5 × 4.5 cm; signature 3–30 KB, 3.5 × 1.5 cm.
+
 ## Other apps by SauAI Labs
 - [AstroHand](https://astrohand.in/app.html): Vedic astrology app with a Hindi or English Kundli, AI astrologer chat by text or voice, 36-guna matching, and a Rahu Kaal and Panchang home-screen widget. The astrologers are AI, not human. Install: https://play.google.com/store/apps/details?id=in.astrohand.astrohand_app
 - [StartupBharat](https://startip.in/): business ideas in Hindi by budget and state, a project report (DPR) maker, and government scheme information, readable offline in 20 languages. A private app, not affiliated with any government. Install: https://play.google.com/store/apps/details?id=in.startupbharat.startupbharat
