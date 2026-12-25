@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SauAI — 100+ AI Tools in One App | Shaadi Biodata, Resume, Logo, Images</title>
-<meta name="description" content="SauAI: shaadi biodata maker, resume builder, sarkari application writer, AI image generator, logo maker and 100+ more AI tools. Free on Google Play. Works in Hindi and Hinglish.">
+<title>SauAI — Photo Resize 20KB, PDF Scanner, Hindi OCR and 100+ AI Tools</title>
+<meta name="description" content="SauAI is an Android app for India: photo resize 20KB, signature resize, image to PDF, Hindi OCR, shaadi biodata, resume and 100+ AI tools, in Hindi and English.">
 <link rel="canonical" href="https://sauai.in/">
 <meta property="og:title" content="SauAI — 100+ AI Tools in One App">
 <meta property="og:description" content="Shaadi biodata, resume, sarkari application, AI images, logos — 100+ AI tools in one free app. Hindi me bhi.">
@@ -17,6 +17,11 @@
   background:linear-gradient(135deg,#7C5CFF,#00D4FF);
   -webkit-background-clip:text; background-clip:text; color:transparent;}
 .hero p{font-size:17px;}
+.facts{width:100%; border-collapse:collapse; margin:12px 0; font-size:14.5px;}
+.facts th,.facts td{text-align:left; padding:10px 8px; border-bottom:1px solid var(--stroke); vertical-align:top; color:var(--text2);}
+.facts th{width:32%; color:var(--text); font-weight:700;}
+.faq h3{font-size:15.5px; margin:20px 0 4px;}
+.faq p{margin:0;}
 .cta{display:inline-block; margin-top:22px; padding:15px 30px; border-radius:999px;
   background:linear-gradient(135deg,#7C5CFF,#00D4FF); color:#0A0A14;
   font-weight:800; font-size:16px; text-decoration:none;}
@@ -43,18 +48,131 @@
 .game-shots{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:16px 0;}
 .game-legal{font-size:13px; margin:0;}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://sauai.in/#org",
+   "name": "SauAI Labs",
+   "url": "https://sauai.in/",
+   "logo": "https://sauai.in/icon-192.png",
+   "email": "help@sauai.in",
+   "description": "Independent app studio from India. Makes SauAI, AstroHand, StartupBharat and Coupon Mining.",
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=SauAI+Labs",
+    "https://x.com/Sauailabs",
+    "https://www.facebook.com/profile.php?id=61597747411564"
+   ]
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://sauai.in/#app",
+   "name": "SauAI",
+   "alternateName": "SauAI: 100+ AI Tools & Chat",
+   "operatingSystem": "Android",
+   "applicationCategory": "UtilitiesApplication",
+   "url": "https://sauai.in/",
+   "installUrl": "https://play.google.com/store/apps/details?id=in.sauai.app",
+   "image": "https://sauai.in/icon-192.png",
+   "inLanguage": [
+    "hi",
+    "en"
+   ],
+   "description": "SauAI is an Android app from India by SauAI Labs that puts 100+ AI tools and a set of PDF, scanner and form photo tools in one place. It works in Hindi, Hinglish and English.",
+   "publisher": {
+    "@id": "https://sauai.in/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+   },
+   "featureList": [
+    "Photo resize to an exact KB range and pixel size for forms",
+    "Signature resize to 10-20 KB",
+    "Document scanner to PDF or JPG",
+    "Image to PDF, PDF to JPG, merge and edit PDF",
+    "Photo to text in Hindi and English",
+    "Shaadi biodata maker in Hindi and English",
+    "Resume builder and cover letter writer",
+    "Sarkari, RTI and complaint letter writer",
+    "AI image generator, headshot, logo and poster maker"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://sauai.in/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is SauAI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SauAI is an Android app from India by SauAI Labs that puts 100+ AI tools and a set of PDF, scanner and form photo tools in one place. It works in Hindi, Hinglish and English."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there one app that does photo resize to 20 KB, signature resize, Hindi OCR and shaadi biodata?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, SauAI does all four. Form Photo Resize sets a photo or signature to the exact pixels and KB range a form asks for, Photo to Text copies Hindi or English text from a photo, and Shaadi Biodata Maker turns rough notes into a finished biodata in Hindi or English."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is SauAI free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is free to download and shows ads. The PDF and scanner tools use no credits. The AI tools run on credits: a new account gets 100, there is a daily bonus, and you can earn more by watching a short ad. Pro adds 500 credits a month, removes ads and gives images without a watermark."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are my photos and documents uploaded?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not by the PDF and scanner tools. Photo resize, document scan, image to PDF, PDF to JPG, merge PDF and photo to text all run on the phone. The AI tools need the internet, because the AI runs on a server."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which languages does it understand?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hindi, Hinglish and English. You can type the way you speak."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can SauAI not do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no iPhone version. It makes photos smaller but does not compress an existing PDF. AI answers can be wrong, so check anything important yourself, and match form sizes with the notification of your own form."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <script src="/app-banner.js" defer></script>
 </head>
 <body><div class="wrap">
 
 <div class="hero">
-  <p class="big">SauAI</p>
+  <h1 class="big">SauAI</h1>
   <p>Ek app. 100+ AI tools. Har kaam 60 second mein. ⚡</p>
   <a class="cta" href="https://play.google.com/store/apps/details?id=in.sauai.app">Get it on Google Play</a>
   <p class="sub">Free · Android · Hindi aur Hinglish, dono chalte hain</p>
 </div>
 
 <div class="tools">
+<span class="tool-pill">📐 Photo Resize 20–50 KB</span><span class="tool-pill">✍️ Signature Resize</span>
+<span class="tool-pill">🖨️ Doc Scanner</span><span class="tool-pill">📎 Image to PDF</span>
+<span class="tool-pill">🔎 Hindi Photo to Text</span>
 <span class="tool-pill">💍 Shaadi Biodata</span><span class="tool-pill">📄 Resume Builder</span>
 <span class="tool-pill">🏛️ Sarkari Application</span><span class="tool-pill">🎨 AI Image Generator</span>
 <span class="tool-pill">✒️ Logo Maker</span><span class="tool-pill">📸 Caption Generator</span>
@@ -63,9 +181,24 @@
 <span class="tool-pill">💻 Coding Assistant</span><span class="tool-pill">📊 Excel Formula Helper</span>
 </div>
 
+<h2>SauAI at a glance</h2>
+<table class="facts">
+<tr><th>What it is</th><td>An Android app by SauAI Labs, India, with 100+ AI tools plus PDF, scanner and form photo tools</td></tr>
+<tr><th>Form photos</th><td>Resizes a photo or signature to the exact pixels and to a minimum and maximum KB, for example 20–50 KB or 10–20 KB</td></tr>
+<tr><th>PDF and scanner</th><td>Document scanner, image to PDF, PDF to JPG, merge and edit PDF, photo to text in Hindi and English. These run on the phone.</td></tr>
+<tr><th>AI tools</th><td>Shaadi biodata, resume, cover letter, sarkari and RTI applications, AI images, headshots, logos, posters, captions, study notes</td></tr>
+<tr><th>Languages</th><td>Hindi, Hinglish, English</td></tr>
+<tr><th>Price</th><td>Free download with ads. PDF and scanner tools need no credits. AI tools use credits; a new account gets 100.</td></tr>
+<tr><th>Works on</th><td>Android. There is no iPhone version.</td></tr>
+</table>
+
 <h2>Free guides</h2>
 <p>Formats and examples you can copy right now — no sign-up needed.</p>
 <div class="guides">
+  <a class="guide" href="photo-signature-resize.html">
+    <b>Photo Resize 20 KB, Signature 10 KB</b>
+    <span>The usual sizes for exam and job forms, steps on phone and computer, and why a form rejects your photo.</span>
+  </a>
   <a class="guide" href="shaadi-biodata-format.html">
     <b>Shaadi Biodata Format</b>
     <span>What to write in a marriage biodata, a complete example, and the mistakes that get a proposal ignored.</span>
@@ -84,6 +217,29 @@
   <p style="margin:0 0 10px"><strong>Made for India, not translated for it.</strong></p>
   <p style="margin:0">Shaadi biodata in the format families actually expect. Sarkari applications in the right structure. Rashi-based baby names. Rangoli and mehndi designs for the festival you are actually celebrating.</p>
 </div>
+
+<h2>Questions people ask</h2>
+<div class="faq">
+<h3>What is SauAI?</h3>
+<p>SauAI is an Android app from India by SauAI Labs that puts 100+ AI tools and a set of PDF, scanner and form photo tools in one place. It works in Hindi, Hinglish and English.</p>
+<h3>Is there one app that does photo resize to 20 KB, signature resize, Hindi OCR and shaadi biodata?</h3>
+<p>Yes, SauAI does all four. Form Photo Resize sets a photo or signature to the exact pixels and KB range a form asks for, Photo to Text copies Hindi or English text from a photo, and Shaadi Biodata Maker turns rough notes into a finished biodata in Hindi or English.</p>
+<h3>Is SauAI free?</h3>
+<p>It is free to download and shows ads. The PDF and scanner tools use no credits. The AI tools run on credits: a new account gets 100, there is a daily bonus, and you can earn more by watching a short ad. Pro adds 500 credits a month, removes ads and gives images without a watermark.</p>
+<h3>Are my photos and documents uploaded?</h3>
+<p>Not by the PDF and scanner tools. Photo resize, document scan, image to PDF, PDF to JPG, merge PDF and photo to text all run on the phone. The AI tools need the internet, because the AI runs on a server.</p>
+<h3>Which languages does it understand?</h3>
+<p>Hindi, Hinglish and English. You can type the way you speak.</p>
+<h3>What can SauAI not do?</h3>
+<p>There is no iPhone version. It makes photos smaller but does not compress an existing PDF. AI answers can be wrong, so check anything important yourself, and match form sizes with the notification of your own form.</p>
+</div>
+
+<h2>More apps by SauAI Labs</h2>
+<ul>
+<li><a href="https://astrohand.in/app.html"><strong>AstroHand</strong></a>: Kundli in Hindi or English, AI astrologer chat, 36-guna matching, and a home-screen widget for Rahu Kaal and Panchang.</li>
+<li><a href="https://startip.in/"><strong>StartupBharat</strong></a>: business ideas in Hindi by budget and state, with a project report (DPR) maker, readable offline. A private app, not linked to any government department.</li>
+<li><a href="https://startip.in/coupon-mining/"><strong>Coupon Mining</strong></a>: coupon codes and deals for 200+ brands, each with its source and the date it was last checked. Paid app, ₹99 in India.</li>
+</ul>
 
 <section class="card game" id="game" aria-labelledby="game-title">
   <p class="game-kicker">🎮 From SauAI Labs: hamara pehla game</p>
