@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kept: receipts, return dates, recalls and pet medicine in one app</title>
+<meta name="description" content="Kept is an Android app that remembers return deadlines, warranties, filter changes, product recalls and pet medicine, and reminds you a week ahead.">
+<meta name="theme-color" content="#FFD93B">
+<link rel="canonical" href="https://sauai.in/kept/">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="Kept">
+<meta property="og:description" content="The dates your household runs on, a week ahead.">
+<meta property="og:image" content="https://sauai.in/kept/share.png">
+<style>
+@font-face{font-family:Bricolage;src:url(display.ttf);font-weight:800;font-display:swap}
+@font-face{font-family:Figtree;src:url(body.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Figtree;src:url(mid.ttf);font-weight:600;font-display:swap}
+:root{--paper:#fff;--counter:#E9EDF6;--ink:#1B2250;--soft:#565D84;--line:#D3D9E9;--marker:#FFD93B;--blue:#2F49D1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--counter);color:var(--ink);font:400 18px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2{font-family:Bricolage,system-ui,sans-serif;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(44px,7.2vw,88px);line-height:.98;letter-spacing:-.03em}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.04;letter-spacing:-.022em}
+h3{font-size:18px;font-weight:600}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.split{display:grid}
+.copy{display:grid;gap:20px;align-content:center;padding:72px 0;max-width:34em}
+/* The store pictures hold a phone from x=120..960, y=416 down; this shows only the phone. */
+.phone{align-self:end;justify-self:center;width:min(100%,380px);aspect-ratio:840/1300;overflow:hidden;border-radius:33px 33px 0 0}
+.phone img{display:block;width:128.571%;height:auto;max-width:none;margin:-49.524% 0 0 -14.286%}
+.hero{background:var(--marker)}
+.brand{display:flex;align-items:center;gap:12px;padding-top:24px;font:800 26px/1 Bricolage,system-ui,sans-serif;letter-spacing:-.02em}
+.brand img{width:40px;height:40px;border-radius:10px}
+.hero p{font-size:20px}
+.soon{font-weight:600}
+.list{padding:88px 0}
+.list dl{margin-top:32px;background:var(--paper);border-radius:6px}
+.list dl div{display:grid;gap:4px;padding:22px 24px}
+.list dl div+div{border-top:1px solid var(--line)}
+dt{font-weight:600;font-size:20px;line-height:1.3}
+dd{color:var(--soft);max-width:60ch}
+.recalls{background:var(--ink);color:#fff}
+.recalls a{color:var(--marker)}
+.recalls :focus-visible{outline-color:var(--marker)}
+.fine{font-size:16px}
+.pets{background:var(--paper)}
+.account{padding:88px 0}
+.account .split{margin-top:32px;gap:32px}
+.account p{color:var(--soft);margin-top:6px}
+.price{background:var(--marker);padding:72px 0}
+.price p{margin-top:18px;max-width:58ch}
+footer{padding:36px 0 48px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px}
+@media(min-width:820px){
+ .split{gap:48px}
+ .hero .split,.recalls .split,.pets .split{grid-template-columns:1.25fr 1fr}
+ .pets .split{grid-template-columns:1fr 1.25fr}.pets .phone{order:-1}
+ .list dl div{grid-template-columns:17em 1fr;gap:24px;align-items:baseline}
+ .account .split{grid-template-columns:repeat(3,1fr)}
+ .recalls .phone,.pets .phone{margin-top:72px}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="brand"><img src="icon.png" alt="" width="40" height="40">Kept</div>
+ <div class="split">
+  <div class="copy">
+   <h1>You bought it.<br>Now keep the receipt working.</h1>
+   <p>Kept remembers the dates your household runs on and reminds you a week ahead, while there is still time to act.</p>
+   <p class="soon">Coming soon to Android phones.</p>
+  </div>
+  <div class="phone"><img src="week.png" width="1080" height="1920" alt="Kept's home screen: nine things need you this week, with pet medicine to give now and return dates coming up."></div>
+ </div>
+</div></header>
+<main>
+<section class="list"><div class="wrap">
+ <h2>What Kept keeps track of</h2>
+ <dl>
+  <div><dt>Returns and refunds</dt><dd>Take a photo of a receipt and Kept fills in what it can read. See the last day to return each item, then follow the refund until it arrives.</dd></div>
+  <div><dt>Warranties</dt><dd>The end date sits next to the receipt you'll need to make a claim.</dd></div>
+  <div><dt>Trials and subscriptions</dt><dd>Get a reminder before a trial ends or the next charge, and see what they add up to in a year.</dd></div>
+  <div><dt>Filters and home upkeep</dt><dd>Save the filter size once. Kept tells you when a change is due.</dd></div>
+  <div><dt>Damage and repairs</dt><dd>Record each room with before and after photos, and share a PDF condition report.</dd></div>
+ </dl>
+</div></section>
+<section class="recalls"><div class="wrap split">
+ <div class="copy">
+  <h2>Check what you own for safety recalls</h2>
+  <p>Kept compares the brands you've saved with US recall notices. You can also look up a product before you buy it used.</p>
+  <p class="fine">Notices come from the US Consumer Product Safety Commission at <a href="https://www.cpsc.gov/Recalls">cpsc.gov/Recalls</a>. Kept is not a government app and is not affiliated with or endorsed by any government agency. Food, medicine, cars and child car seats are not covered, and a match can be missed if a brand or model is entered incorrectly.</p>
+ </div>
+ <div class="phone"><img src="recalls.png" loading="lazy" width="1080" height="1920" alt="Kept's safety recalls screen: no matching recalls found, with a search box to look up any product."></div>
+</div></section>
+<section class="pets"><div class="wrap split">
+ <div class="copy">
+  <h2>Pet medicine, dose by dose</h2>
+  <p>Set a schedule for each pet and mark a dose as given. Kept alerts you when one is missed and when a refill is due, and keeps vet records in the same place.</p>
+  <p class="fine">Kept does not give veterinary advice. Follow your vet's instructions.</p>
+ </div>
+ <div class="phone"><img src="pets.png" loading="lazy" width="1080" height="1920" alt="Kept's pets screen: Biscuit's doses for today, medicines and vet records."></div>
+</div></section>
+<section class="account"><div class="wrap">
+ <h2>Your records stay yours</h2>
+ <div class="split">
+  <div><h3>No account needed</h3><p>You can use Kept without signing in. Your records are saved on your phone, and there are no ads.</p></div>
+  <div><h3>Why Kept offers Google sign-in</h3><p>If you sign in, Kept backs up your records and photos to a hidden folder in your own Google Drive, so you can get them back on a new phone. Kept shows your email address so you know which account is used.</p></div>
+  <div><h3>What Kept can't see</h3><p>Kept can open only its own backup, not your other Drive files. We never receive your records. You can turn the backup off or delete it in Settings.</p></div>
+ </div>
+</div></section>
+<section class="price"><div class="wrap">
+ <h2>Free for your first 20 saved items</h2>
+ <p>Kept Plus removes the limit for $3.99 a month in the US. Cancel any time in Google Play. Recall checks, pets and pet medicine are always free, and everything you've saved stays yours if you cancel.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Kept is made by SauAI Labs</span><a href="privacy.html">Privacy policy</a><a href="mailto:help@sauai.in">help@sauai.in</a></div></footer>
+</body>
+</html>
